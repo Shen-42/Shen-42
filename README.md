@@ -8,20 +8,15 @@ how to evaluate machine translation and LLM output.
 
 ### Projects
 
-[**NYC 15-Minute City Explorer**](https://github.com/Shen-42/nyc-15min) ⋅ [live](https://www.nyc15min.com/)
-Shows what you can reach on foot in 15 minutes anywhere in NYC.
+[**NYC 15-Minute City Explorer**](https://github.com/Shen-42/nyc-15min) ⋅ Shows what you can reach on foot in 15 minutes anywhere in NYC.
 
-[**Toronto Crash Coverage Framing**](https://github.com/Shen-42/media-bias) ⋅ [results](https://shen-42.github.io/media-bias/)
-Measures how Toronto news describes crashes with pedestrians and cyclists.
+[**Toronto Crash Coverage Framing**](https://github.com/Shen-42/media-bias) ⋅ Measures how Toronto news describes crashes with pedestrians and cyclists.
 
-[**Bridge Translator**](https://github.com/Shen-42/bridge-translator) ⋅ [results](https://shen-42.github.io/bridge-translator/)
-Turns bridge game shorthand into plain English.
+[**Bridge Translator**](https://github.com/Shen-42/bridge-translator) ⋅ Turns bridge game shorthand into plain English.
 
-[**Machine Translation Metrics by Phenomenon**](https://github.com/mrassell/machine-translation-project) ⋅ [paper](https://github.com/mrassell/machine-translation-project/blob/main/final.pdf)
-A team project testing which machine translation metrics match human judgments.
+[**Machine Translation Metrics by Phenomenon**](https://github.com/mrassell/machine-translation-project) ⋅ A team project testing which machine translation metrics match human judgments.
 
-[**Gallbladder Tracker**](https://github.com/Shen-42/gallbladder-tracker) ⋅ [demo](https://shen-42.github.io/gallbladder-tracker/)
-Shows which foods came before pain episodes.
+[**Gallbladder Tracker**](https://github.com/Shen-42/gallbladder-tracker) ⋅ Shows which foods came before pain episodes.
 
 ---
 
