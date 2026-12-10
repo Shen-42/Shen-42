@@ -6,7 +6,7 @@ how to evaluate machine translation and LLM output.
 
 ---
 
-### Projects
+### Featured Projects
 
 [**NYC 15-Minute City Explorer**](https://github.com/Shen-42/nyc-15min) ⋅ Shows what you can reach on foot in 15 minutes anywhere in NYC.
 
@@ -15,8 +15,6 @@ how to evaluate machine translation and LLM output.
 [**Bridge Translator**](https://github.com/Shen-42/bridge-translator) ⋅ Turns bridge game shorthand into plain English.
 
 [**Machine Translation Metrics by Phenomenon**](https://github.com/mrassell/machine-translation-project) ⋅ A team project testing which machine translation metrics match human judgments.
-
-[**Gallbladder Tracker**](https://github.com/Shen-42/gallbladder-tracker) ⋅ Shows which foods came before pain episodes.
 
 ---
 
